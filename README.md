@@ -1,17 +1,117 @@
-# spark_app
+<div align="center">
+  <img src="assets/images/spark_mark.png" width="88" alt="Spark Logo">
 
-A new Flutter project.
+  # Spark · 小火花
 
-## Getting Started
+  **Don't lose your Spark.**
 
-This project is a starting point for a Flutter application.
+  一款面向长期成长的个人记录与自我管理应用。
+</div>
 
-A few resources to get you started if this is your first Flutter project:
+## 关于 Spark
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Spark 希望提供一种低压力的成长记录方式。
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+它不仅记录任务是否完成，也关注一天真实发生的事情，包括时间投入、身体状态、情绪变化、生活体验和重要选择。用户可以通过长期记录与复盘，逐渐了解自己的生活节奏，并看见知识、技能、健康和作品等成长资产的积累。
+
+Spark 不强调排行榜和强制连续打卡。即使某一天暂停，过去的成长也不会被清零。
+
+## 主要功能
+
+| 模块 | 功能 |
+| --- | --- |
+| **今天** | 状态评估、任务规划、行为日志、每日状态和历史复盘 |
+| **成长** | 成长数据、能力趋势、周期报告、AI 洞察和人生时间轴 |
+| **生活** | 记录日常、旅行、音乐、阅读、图片和重要体验 |
+| **资产** | 汇总时间、知识、技能、健康、作品与主动取舍 |
+| **决策** | 保存重大决策、冷静期、思考过程、最终结果和未来回望 |
+| **我的** | 管理账户、个人资料、主题、字体、隐私和功能模块 |
+
+### 今天
+
+通过状态评估、任务规划和行为日志，记录“准备做什么”与“实际发生了什么”。用户可以切换日期回顾过去的计划、状态和时间使用情况。
+
+### 成长
+
+汇总专注、阅读、运动、任务和长期目标等数据，并通过周报、月报、年度报告和趋势图展示个人变化。人生时间轴用于保存真正重要的成长节点。
+
+### 生活
+
+记录无法用任务清单表达的生活片段，支持文字、图片、音乐、倒数日、标签筛选和关键词搜索，并提供历史回忆与写给未来的留言。
+
+### 资产
+
+将长期投入整理为知识、技能、健康和作品等成长资产。反向记账用于记录主动放弃的低价值消费或时间消耗，以及因此保留的金钱、时间和注意力。
+
+### 决策
+
+为重要选择保存完整的思考过程，包括决策原因、不行动的结果、影响周期、冷静期、最终选择和实际结果，方便以后重新回望当时的判断。
+
+## 设计理念
+
+- 不通过连续签到和排行榜制造焦虑；
+- 同时关注计划、行动、状态和恢复；
+- 用长期趋势代替对单日表现的评价；
+- 保持克制、柔和、清晰的界面风格；
+- 让记录最终帮助用户理解自己，而不只是产生更多数据。
+
+## 当前状态
+
+项目目前处于 **Flutter 产品原型与核心功能开发阶段**。
+
+主要页面与基础交互已经完成，支持 Android、iOS、Web 和 Windows 工程结构。部分数据仍为界面演示数据，本地数据库、云端同步、正式账户系统和 AI 分析能力仍在持续开发中。
+
+## 技术栈
+
+- Flutter
+- Dart
+- Material 3
+- HarmonyOS Sans SC
+- Flutter 原生状态管理
+- Android / iOS / Web / Windows
+
+## 项目结构
+
+```text
+lib/
+├─ core/          # 数据模型、账户、设置与核心逻辑
+├─ pages/         # 今天、成长、生活、资产、决策等页面
+├─ widgets/       # 通用组件和业务组件
+├─ home_page.dart # 主导航
+└─ main.dart      # 应用入口与主题配置
+```
+
+## 本地运行
+
+```bash
+git clone https://github.com/fishjoyness/spark.git
+cd spark
+flutter pub get
+flutter run
+```
+
+运行前可检查 Flutter 环境：
+
+```bash
+flutter doctor
+```
+
+## 构建 Android APK
+
+```bash
+flutter build apk --release
+```
+
+构建完成后，APK 通常位于：
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
+## 开发计划
+
+后续将继续完善真实数据存储、账户同步、成长统计、AI 洞察、周期报告、生活媒体记录、数据导出以及自动化测试。
+
+## 说明
+
+本仓库目前尚未添加正式开源许可证。代码公开可见不代表自动授权复制、分发或商业使用。
